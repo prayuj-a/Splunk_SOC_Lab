@@ -1,0 +1,45 @@
+# Credentials and private configuration
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+*.pfx
+*.p12
+*.lic
+passwd
+splunk.secret
+server.pem
+authentication.conf
+passwords.conf
+inputs.conf
+outputs.conf
+web.conf
+# Raw data, samples, archives and VM artifacts
+private/
+raw-data/
+samples/
+*.pcap
+*.pcapng
+*.evtx
+*.log
+*.exe
+*.dll
+*.zip
+*.7z
+*.tar
+*.gz
+*.iso
+*.ova
+*.ovf
+*.vmdk
+*.vmem
+*.vmsn
+*.vmss
+*.vmx
+*.qcow2
+# Local files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
